@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "754086763762",
+    "project_id": "diana-c7152",
+    "storage_bucket": "diana-c7152.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754086763762:android:c14d472454994a17ba846b",
+        "android_client_info": {
+          "package_name": "com.diana.animalmatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALDSXWnJwhTD6XI06cIVSonlN5-bOlHGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754086763762:android:13876cbc3718b1f7ba846b",
+        "android_client_info": {
+          "package_name": "com.yourcompany.animalmatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALDSXWnJwhTD6XI06cIVSonlN5-bOlHGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
